@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/itsankit52/DSA-SERIES/tree/master/0014-longest-common-prefix) |
+| [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0520-detect-capital](https://github.com/itsankit52/DSA-SERIES/tree/master/0520-detect-capital) |
 ## Divide and Conquer
 |  |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Depth-First Search
@@ -285,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Breadth-First Search
@@ -307,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## DP on Trees
@@ -318,4 +322,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/itsankit52/DSA-SERIES/tree/master/0094-binary-tree-inorder-traversal) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
