@@ -10,72 +10,67 @@
 
 class Solution {
 public:
-    unordered_map<TreeNode*, TreeNode*> mp;
 
-    void mark(TreeNode* root) {
-        queue<TreeNode*> q;
-        q.push(root);
+    // Step 1: Create parent mapping using DFS
+    void markParents(TreeNode* root,
+                     unordered_map<TreeNode*, TreeNode*>& parent) {
 
-        while (!q.empty()) {
-            TreeNode* curr = q.front();
-            q.pop();
+        if (root == NULL)
+            return;
 
-            if (curr->left) {
-                mp[curr->left] = curr;
-                q.push(curr->left);
-            }
+        if (root->left) {
+            parent[root->left] = root;
+            markParents(root->left, parent);
+        }
 
-            if (curr->right) {
-                mp[curr->right] = curr;
-                q.push(curr->right);
-            }
+        if (root->right) {
+            parent[root->right] = root;
+            markParents(root->right, parent);
         }
     }
 
+    // Step 2: Find nodes at distance K using BFS
     vector<int> distanceK(TreeNode* root, TreeNode* target, int k) {
-        mark(root);
-
+        unordered_map<TreeNode*, TreeNode*> parent;
+        markParents(root, parent);
         queue<TreeNode*> q;
-        unordered_set<TreeNode*> vis;
-
+        unordered_set<TreeNode*> visited;
         q.push(target);
-        vis.insert(target);
-
-        int d = 0;
-
-        while (!q.empty() && d < k) {
-            int sz = q.size();
-
-            while (sz--) {
-                TreeNode* curr = q.front();
+        visited.insert(target);
+        int distance = 0;
+        while (!q.empty()) {
+            int size = q.size();
+            if (distance == k)
+                break;
+            // Process current level
+            for (int i = 0; i < size; i++) {
+                TreeNode* node = q.front();
                 q.pop();
-
-                if (curr->left && !vis.count(curr->left)) {
-                    vis.insert(curr->left);
-                    q.push(curr->left);
+                // Visit left child
+                if (node->left && !visited.count(node->left)) {
+                    q.push(node->left);
+                    visited.insert(node->left);
                 }
-
-                if (curr->right && !vis.count(curr->right)) {
-                    vis.insert(curr->right);
-                    q.push(curr->right);
+                // Visit right child
+                if (node->right && !visited.count(node->right)) {
+                    q.push(node->right);
+                    visited.insert(node->right);
                 }
-
-                if (mp.count(curr) && !vis.count(mp[curr])) {
-                    vis.insert(mp[curr]);
-                    q.push(mp[curr]);
+                // Visit parent
+                if (parent.count(node) &&
+                    !visited.count(parent[node])) {
+                    q.push(parent[node]);
+                    visited.insert(parent[node]);
                 }
             }
-
-            d++;
+            distance++;
         }
 
         vector<int> ans;
-
         while (!q.empty()) {
             ans.push_back(q.front()->val);
             q.pop();
         }
-
         return ans;
     }
 };
