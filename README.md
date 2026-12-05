@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
@@ -290,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/itsankit52/DSA-SERIES/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0112-path-sum) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
