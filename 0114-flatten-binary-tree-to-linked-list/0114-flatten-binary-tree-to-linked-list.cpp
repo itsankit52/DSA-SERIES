@@ -12,30 +12,25 @@
  */
 class Solution {
 public:
-    void preorder(TreeNode* root, vector<TreeNode*>& vec) {
-        if (root == NULL) return;
-
-        // push root value in vector 
-        vec.push_back(root);
-
-        preorder(root->left, vec);
-        preorder(root->right, vec);
-    }
     void flatten(TreeNode* root) {
-        vector<TreeNode*> vec;
+        TreeNode* current = root;
 
-        // store using preorder traversal
-        preorder(root, vec);
-
-        // Rearrange pointers & nodes values 
-        for (int i = 0; i < vec.size(); i++) {
-            vec[i]->left = NULL;
-
-            if (i + 1 < vec.size()) 
-                vec[i]->right = vec[i + 1];
-
-            else 
-                vec[i]->right = NULL;
+        while (current != NULL) {
+            if (current->left != NULL) {
+                // Find rightmost node of left subtree
+                TreeNode* previous = current->left;
+                while (previous->right != NULL)
+                    previous = previous->right;
+                
+                // Connect rightmost node to original right subtree
+                previous->right = current->right;
+                // Move left subtree to right
+                current->right = current->left;
+                // Make left pointer NULL
+                current->left = NULL;
+            }
+            // Move to next node
+            current = current->right;
         }
     }
 };
