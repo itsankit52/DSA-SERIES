@@ -11,25 +11,16 @@
  */
 class Solution {
 public:
-TreeNode*build(vector<int>&preorder,vector<int>&inorder,int &idx,int st, int end,unordered_map<int,int>&mpp){
-    if(st>end) return NULL;
-    int ele = preorder[idx++];
-    TreeNode*root=new TreeNode(ele);
-    int position = mpp[ele];
-
-    root->left=build(preorder,inorder,idx,st,position-1,mpp);
-
-    root->right=build(preorder,inorder,idx,position+1, end,mpp);
-    return root;
-
-}
     TreeNode* bstFromPreorder(vector<int>& preorder) {
-        vector<int>inorder=preorder;
-        sort(inorder.begin(), inorder.end());
-        unordered_map<int,int>mpp;
-        for(int i =0;i<inorder.size();i++) mpp[inorder[i]] = i;
+        int i =0; 
+        return build(preorder, i, INT_MAX);
+    }
 
-        int idx=0;
-        return build(preorder, inorder,idx,0,inorder.size()-1,mpp);
+    TreeNode*build(vector<int>&preorder, int&i, int bound){
+        if (i == preorder.size() || preorder[i]>bound) return NULL;
+        TreeNode*root=new TreeNode(preorder[i++]);
+        root->left = build(preorder,i, root->val);
+        root->right = build(preorder,i, bound);
+        return root;
     }
 };
