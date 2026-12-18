@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0520-detect-capital](https://github.com/itsankit52/DSA-SERIES/tree/master/0520-detect-capital) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/itsankit52/DSA-SERIES/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/itsankit52/DSA-SERIES/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
 |  |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/itsankit52/DSA-SERIES/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/itsankit52/DSA-SERIES/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/itsankit52/DSA-SERIES/tree/master/0441-arranging-coins) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/itsankit52/DSA-SERIES/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3875-construct-uniform-parity-array-i](https://github.com/itsankit52/DSA-SERIES/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -432,4 +434,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/itsankit52/DSA-SERIES/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/itsankit52/DSA-SERIES/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/itsankit52/DSA-SERIES/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
