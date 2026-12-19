@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/itsankit52/DSA-SERIES/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/itsankit52/DSA-SERIES/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/itsankit52/DSA-SERIES/tree/master/0287-find-the-duplicate-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0334-increasing-triplet-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/itsankit52/DSA-SERIES/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/itsankit52/DSA-SERIES/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0410-split-array-largest-sum) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0334-increasing-triplet-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0410-split-array-largest-sum) |
 | [0605-can-place-flowers](https://github.com/itsankit52/DSA-SERIES/tree/master/0605-can-place-flowers) |
 ## Tree
@@ -447,4 +449,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/itsankit52/DSA-SERIES/tree/master/1071-greatest-common-divisor-of-strings) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
