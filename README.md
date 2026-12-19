@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/itsankit52/DSA-SERIES/tree/master/0151-reverse-words-in-a-string) |
 | [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0345-reverse-vowels-of-a-string](https://github.com/itsankit52/DSA-SERIES/tree/master/0345-reverse-vowels-of-a-string) |
 | [0520-detect-capital](https://github.com/itsankit52/DSA-SERIES/tree/master/0520-detect-capital) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/itsankit52/DSA-SERIES/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/itsankit52/DSA-SERIES/tree/master/1768-merge-strings-alternately) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/itsankit52/DSA-SERIES/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/itsankit52/DSA-SERIES/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/itsankit52/DSA-SERIES/tree/master/0287-find-the-duplicate-number) |
+| [0345-reverse-vowels-of-a-string](https://github.com/itsankit52/DSA-SERIES/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/itsankit52/DSA-SERIES/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/itsankit52/DSA-SERIES/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1768-merge-strings-alternately](https://github.com/itsankit52/DSA-SERIES/tree/master/1768-merge-strings-alternately) |
