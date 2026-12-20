@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/itsankit52/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0345-reverse-vowels-of-a-string](https://github.com/itsankit52/DSA-SERIES/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/itsankit52/DSA-SERIES/tree/master/0443-string-compression) |
 | [0520-detect-capital](https://github.com/itsankit52/DSA-SERIES/tree/master/0520-detect-capital) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/itsankit52/DSA-SERIES/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/itsankit52/DSA-SERIES/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/itsankit52/DSA-SERIES/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/itsankit52/DSA-SERIES/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/itsankit52/DSA-SERIES/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/itsankit52/DSA-SERIES/tree/master/1768-merge-strings-alternately) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/itsankit52/DSA-SERIES/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/itsankit52/DSA-SERIES/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/itsankit52/DSA-SERIES/tree/master/0152-maximum-product-subarray) |
+| [0392-is-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0410-split-array-largest-sum) |
 ## Simulation
 |  |
