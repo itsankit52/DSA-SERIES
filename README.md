@@ -8,6 +8,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | ------- |
 | [0001-two-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/itsankit52/DSA-SERIES/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/itsankit52/DSA-SERIES/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/itsankit52/DSA-SERIES/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/itsankit52/DSA-SERIES/tree/master/0016-3sum-closest) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/itsankit52/DSA-SERIES/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/itsankit52/DSA-SERIES/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0018-4sum) |
@@ -292,6 +294,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/itsankit52/DSA-SERIES/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0334-increasing-triplet-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0410-split-array-largest-sum) |
 | [0605-can-place-flowers](https://github.com/itsankit52/DSA-SERIES/tree/master/0605-can-place-flowers) |
