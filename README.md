@@ -193,6 +193,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0392-is-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/itsankit52/DSA-SERIES/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/itsankit52/DSA-SERIES/tree/master/1768-merge-strings-alternately) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/itsankit52/DSA-SERIES/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/itsankit52/DSA-SERIES/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/itsankit52/DSA-SERIES/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Math
@@ -447,6 +448,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/itsankit52/DSA-SERIES/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/itsankit52/DSA-SERIES/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Monotonic Stack
 |  |
 | ------- |
