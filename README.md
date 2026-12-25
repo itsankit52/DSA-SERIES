@@ -317,6 +317,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0113-path-sum-ii](https://github.com/itsankit52/DSA-SERIES/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/itsankit52/DSA-SERIES/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0173-binary-search-tree-iterator](https://github.com/itsankit52/DSA-SERIES/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/itsankit52/DSA-SERIES/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -389,6 +390,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0113-path-sum-ii](https://github.com/itsankit52/DSA-SERIES/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/itsankit52/DSA-SERIES/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/itsankit52/DSA-SERIES/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0173-binary-search-tree-iterator](https://github.com/itsankit52/DSA-SERIES/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/itsankit52/DSA-SERIES/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -414,6 +416,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/itsankit52/DSA-SERIES/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/itsankit52/DSA-SERIES/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0173-binary-search-tree-iterator](https://github.com/itsankit52/DSA-SERIES/tree/master/0173-binary-search-tree-iterator) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/itsankit52/DSA-SERIES/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Backtracking
 |  |
@@ -434,6 +437,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0173-binary-search-tree-iterator](https://github.com/itsankit52/DSA-SERIES/tree/master/0173-binary-search-tree-iterator) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/itsankit52/DSA-SERIES/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/itsankit52/DSA-SERIES/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -443,6 +447,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Design
 |  |
 | ------- |
+| [0173-binary-search-tree-iterator](https://github.com/itsankit52/DSA-SERIES/tree/master/0173-binary-search-tree-iterator) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Linked List
 |  |
@@ -465,4 +470,8 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0334-increasing-triplet-subsequence) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/itsankit52/DSA-SERIES/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
