@@ -61,6 +61,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/itsankit52/DSA-SERIES/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/itsankit52/DSA-SERIES/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/itsankit52/DSA-SERIES/tree/master/1539-kth-missing-positive-number) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/itsankit52/DSA-SERIES/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1901-find-a-peak-element-ii](https://github.com/itsankit52/DSA-SERIES/tree/master/1901-find-a-peak-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/itsankit52/DSA-SERIES/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/itsankit52/DSA-SERIES/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0645-set-mismatch](https://github.com/itsankit52/DSA-SERIES/tree/master/0645-set-mismatch) |
 | [0912-sort-an-array](https://github.com/itsankit52/DSA-SERIES/tree/master/0912-sort-an-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/itsankit52/DSA-SERIES/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/itsankit52/DSA-SERIES/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Heap (Priority Queue)
 |  |
@@ -192,6 +194,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0350-intersection-of-two-arrays-ii](https://github.com/itsankit52/DSA-SERIES/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/itsankit52/DSA-SERIES/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/itsankit52/DSA-SERIES/tree/master/0443-string-compression) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/itsankit52/DSA-SERIES/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/itsankit52/DSA-SERIES/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/itsankit52/DSA-SERIES/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/itsankit52/DSA-SERIES/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -221,6 +224,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0645-set-mismatch](https://github.com/itsankit52/DSA-SERIES/tree/master/0645-set-mismatch) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/itsankit52/DSA-SERIES/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/itsankit52/DSA-SERIES/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/itsankit52/DSA-SERIES/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Bit Manipulation
 |  |
